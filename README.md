@@ -38,7 +38,7 @@ The objective is to study how retrieval quality impacts answer generation and to
 
 ### 1. Query Embedding
 
-Transforms input queries into dense vector representations using MiniLM.
+Encodes input queries into dense vector representations using a MiniLM-based sentence transformer.
 
 ### 2. Vector Retrieval (FAISS)
 
@@ -73,6 +73,14 @@ Uses Qwen (via NVIDIA API) to generate answers from retrieved context.
 
 ---
 
+### 🔍 Key Observation
+
+The adaptive retrieval strategy improves semantic similarity scores compared to the baseline, while introducing a modest latency overhead due to dynamic retrieval and reranking steps.
+
+This highlights an important system trade-off between **response quality and efficiency**, which is critical in real-world RAG deployments.
+
+---
+
 ## 📈 Experimental Summary
 
 | Metric              | Baseline    | Adaptive      |
@@ -99,16 +107,14 @@ Uses Qwen (via NVIDIA API) to generate answers from retrieved context.
 
 Common failure cases observed:
 
-* **Incomplete retrieval** → missing relevant context
-* **Context fragmentation** → split information across chunks
-* **Ambiguous queries** → multiple possible interpretations
-* **Noise from high top_k** → irrelevant chunks affecting output
+- Missing or insufficient context in retrieved documents  
+- Fragmented information across multiple chunks  
+- Ambiguous queries with multiple interpretations  
+- Retrieval noise at higher `top_k` values  
 
 ---
 
 ## 🔬 Research Insights
-
-### Key Observations
 
 1. **Retrieval vs Generation Bottleneck**
    Most errors originated from irrelevant or incomplete retrieved context rather than limitations of the language model.
@@ -127,9 +133,27 @@ Common failure cases observed:
 
 ---
 
-### Conclusion
+## ⚠️ Limitations
 
-Improving **retrieval precision and context quality** leads to more consistent gains than scaling model size alone.
+- Evaluation performed on a relatively small, domain-specific dataset  
+- Limited number of queries (n=5) may not fully represent real-world variability  
+- Results should be interpreted as controlled experimental observations rather than large-scale benchmarks  
+- Current adaptive retrieval uses heuristic rules rather than learned strategies  
+
+---
+
+## 🚀 Future Work
+
+- Replace rule-based adaptive retrieval with a **learned or embedding-driven strategy**
+- Use query embedding variance or confidence scores to dynamically determine retrieval depth
+- Explore reinforcement learning or policy-based retrieval optimization
+
+---
+
+
+## 🎯 Key Takeaway
+
+This project demonstrates that **targeted improvements in retrieval (adaptive selection + reranking)** provide measurable gains in answer quality, with manageable latency trade-offs.
 
 ---
 
@@ -172,15 +196,4 @@ Modes:
 
 ---
 
-## 🎯 Key Takeaway
 
-This project demonstrates that **targeted improvements in retrieval (adaptive selection + reranking)** provide measurable gains in answer quality, with manageable latency trade-offs.
-
----
-
-## 🚀 Future Work
-
-* Query-aware adaptive retrieval using learned policies
-* Hybrid retrieval (BM25 + dense vectors)
-* Larger evaluation datasets
-* LLM-based evaluation metrics (e.g., judge models)
