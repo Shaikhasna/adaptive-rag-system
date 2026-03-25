@@ -1,0 +1,9 @@
+Machine learning is a subset of artificial intelligence that focuses on building systems that can learn from data. Instead of being explicitly programmed, these systems improve their performance through experience.
+
+There are three main types of machine learning: supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data.
+
+Common algorithms include linear regression, decision trees, support vector machines, and neural networks. Each algorithm has its strengths and is suited for different types of problems.
+
+Model evaluation is an important step in machine learning. Metrics such as accuracy, precision, recall, and F1-score are used to assess performance. Cross-validation helps ensure that models generalize well to unseen data.
+
+Machine learning is widely used in applications such as recommendation systems, fraud detection, image recognition, and natural language processing.

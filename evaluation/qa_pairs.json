@@ -1,0 +1,18 @@
+[
+  {
+    "question": "What is fraud detection?",
+    "answer": "Fraud detection in banking systems uses machine learning to identify suspicious transactions."
+  },
+  {
+    "question": "What is RAG?",
+    "answer": "Retrieval-Augmented Generation combines retrieval with language models to improve answer accuracy."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a subset of artificial intelligence that learns from data."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep learning is a subset of machine learning that uses neural networks with multiple layers."
+  }
+]

@@ -1,0 +1,9 @@
+One of the key challenges in Retrieval-Augmented Generation systems is context fragmentation. When documents are split into chunks, important information may be distributed across multiple chunks, making it difficult for the model to generate accurate responses.
+
+Chunk size and overlap play a crucial role in retrieval performance. Smaller chunks provide more precise retrieval but may lack context, while larger chunks provide better context but may reduce retrieval accuracy. Adaptive chunking strategies aim to balance this trade-off.
+
+Embedding models are another important factor. Different embedding models capture semantic meaning differently, affecting retrieval quality. Sentence-transformers are commonly used due to their efficiency and performance.
+
+Re-ranking is often used to improve retrieval results. After initial retrieval, a secondary model re-orders the results based on relevance. This helps improve the quality of context passed to the language model.
+
+Latency is also a critical consideration. RAG systems must balance retrieval accuracy with response time. Efficient indexing and optimized pipelines are required for real-time applications.

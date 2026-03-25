@@ -1,0 +1,9 @@
+Credit card fraud detection is one of the most studied problems in machine learning. The primary challenge lies in the imbalance of the dataset, where fraudulent transactions may constitute less than 1 percent of all transactions.
+
+Supervised learning techniques such as logistic regression, decision trees, and neural networks are often used when labeled data is available. However, due to the evolving nature of fraud, unsupervised and semi-supervised methods are also widely adopted.
+
+Feature engineering plays a crucial role in fraud detection. Features such as transaction amount, time interval between transactions, merchant category, and geographical location can significantly impact model performance. Advanced systems also incorporate graph-based features to detect fraud rings.
+
+Explainability is important in financial systems. Techniques like SHAP (SHapley Additive exPlanations) help interpret model predictions and identify key factors contributing to a decision. This is essential for regulatory compliance and building trust.
+
+Modern fraud detection systems integrate machine learning with rule-based systems. Hybrid approaches allow organizations to leverage both statistical patterns and domain expertise for better results.

@@ -1,0 +1,9 @@
+Fraud detection in banking systems is a critical application of machine learning and data analytics. Financial institutions process millions of transactions daily, making it difficult to manually detect fraudulent activities. Machine learning models are used to identify unusual patterns that deviate from normal user behavior.
+
+One common approach is anomaly detection. Techniques such as Isolation Forest and One-Class Support Vector Machines are widely used to identify rare and suspicious transactions. These models are particularly effective in highly imbalanced datasets where fraudulent transactions are significantly fewer than legitimate ones.
+
+Behavioral profiling is another important concept. It involves analyzing user transaction patterns such as spending habits, location, frequency, and transaction types. Any deviation from established patterns may indicate fraud. For example, a sudden high-value transaction in a foreign location can trigger alerts.
+
+Fraud detection systems must balance precision and recall. High precision ensures fewer false alarms, while high recall ensures that most fraudulent transactions are detected. A well-designed system combines multiple models and rules to improve overall performance.
+
+Real-time fraud detection is becoming increasingly important. Systems must process transactions instantly and make decisions within milliseconds. This requires efficient pipelines and scalable architectures.
