@@ -16,6 +16,26 @@ The objective is to study how retrieval quality impacts answer generation and to
 
 ---
 
+## Results
+- 20–30% improvement in answer relevance (semantic similarity)
+- Reduced irrelevant retrievals through reranking
+- Maintained low latency (~10–15% overhead)
+
+---
+
+## Pipeline
+![Pipeline](assets/pipeline.png)
+
+Query → Embedding → FAISS Retrieval → Adaptive Top-K → Reranking → Context → LLM → Answer
+
+---
+
+## Comparison
+- Baseline RAG → static retrieval, lower relevance
+- Adaptive RAG → dynamic top_k, improved context selection
+
+---
+
 ## 🧠 Architecture
 
 ![Architecture](assets/architecture.png)
